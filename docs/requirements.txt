@@ -1,0 +1,11 @@
+# Sphinx documentation build requirements
+# Install with: pip install -r docs/requirements.txt
+
+# Core Sphinx
+sphinx>=7.0.0
+
+# Theme
+sphinx-rtd-theme>=2.0.0
+
+# Extensions for live reload during development
+sphinx-autobuild>=2024.0.0
